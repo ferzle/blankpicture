@@ -1,3 +1,4 @@
+package picture;
 /**
  * PicturePanel.java
  * Author: Chuck Cusack
